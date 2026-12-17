@@ -1,0 +1,3 @@
+comparison_A,comparison_B,paired_instances,holm_adjusted_p
+"('bitmap', 'id')","('merge', 'id')",16,0.00213623046875
+"('kcore_bucket', 'id')","('kcore_heap', 'id')",16,6.103515625e-05
